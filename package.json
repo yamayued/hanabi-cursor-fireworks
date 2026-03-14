@@ -1,0 +1,24 @@
+{
+  "name": "hanabi-cursor-fireworks",
+  "version": "0.1.0",
+  "description": "A lightweight cursor-reactive hanabi and firework canvas effect with click bursts and idle embers.",
+  "type": "module",
+  "main": "./src/hanabi-cursor-fireworks.js",
+  "exports": {
+    ".": "./src/hanabi-cursor-fireworks.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "canvas",
+    "cursor",
+    "fireworks",
+    "hanabi",
+    "particles",
+    "animation"
+  ],
+  "license": "MIT"
+}

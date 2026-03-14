@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hanabi Cursor Fireworks Demo</title>
+  <meta name="description" content="Standalone hanabi cursor fireworks demo.">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./demo.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="panel">
+      <p class="eyebrow">Hanabi Cursor Fireworks</p>
+      <h1>Small fireworks that stay elegant.</h1>
+      <p class="lede">
+        A reusable cursor and click firework effect extracted from the Cocorobi hero experiments.
+      </p>
+
+      <div class="controls">
+        <label class="control">
+          <span>Intensity <strong id="intensity-value">82%</strong></span>
+          <input id="intensity" type="range" min="25" max="135" value="82">
+        </label>
+        <label class="control">
+          <span>Gravity <strong id="gravity-value">100%</strong></span>
+          <input id="gravity" type="range" min="40" max="180" value="100">
+        </label>
+        <label class="toggle">
+          <input id="idle-toggle" type="checkbox" checked>
+          <span>Idle embers</span>
+        </label>
+      </div>
+
+      <div class="metrics">
+        <div><span>FPS</span><strong id="metric-fps">0</strong></div>
+        <div><span>Frame</span><strong id="metric-frame">0.0ms</strong></div>
+        <div><span>Render</span><strong id="metric-render">0.0ms</strong></div>
+        <div><span>Particles</span><strong id="metric-particles">0</strong></div>
+        <div><span>Peak</span><strong id="metric-peak">0</strong></div>
+        <div><span>State</span><strong id="metric-state">Sleeping</strong></div>
+      </div>
+    </section>
+
+    <section class="stage-wrap">
+      <div class="stage" id="stage">
+        <div class="noise" aria-hidden="true"></div>
+        <div class="copy">
+          <p class="eyebrow">Standalone Demo</p>
+          <h2>Click anywhere in this stage.</h2>
+          <p>Move slowly for embers, stop for small hanabi sparks, and click for a narrow launch.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="./demo.js"></script>
+</body>
+</html>
